@@ -1,2 +1,2 @@
-# -date-invitation
+# date-invitation
     Funny date invitation
